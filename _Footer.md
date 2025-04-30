@@ -1,1 +1,1 @@
-![new tab](chrome://new-tab-page)
+![sm64](https://nintendoboi2222.github.io/games/SM64/)
