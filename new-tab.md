@@ -1,0 +1,1 @@
+![new tab](https://quiz-40.github.io/settings.html)
